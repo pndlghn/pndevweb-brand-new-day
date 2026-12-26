@@ -12,12 +12,12 @@ const projects = [
     {
       id: 2,
       category: 'Company Profile · Katalog',
-      title: 'Nusantara Craft Studio',
+      title: 'Dodol Picnic Garut',
       description:
         'Website profil bisnis dan katalog produk yang ringan, responsif di mobile, serta dirancang agar calon klien lebih cepat memahami kualitas layanan.',
       imageLabel: 'Web Profile Preview',
       panelClass: 'bg-[#CFE7EE] text-charcoal',
-      href: '#kontak',
+      href: 'https://picnicdodolgarut.id',
     },
   ];
   
